@@ -1,5 +1,3 @@
 # About me 👋
 
-
- 🔭 I’m currently working on soda bottles...
-
+🔭 Working on artificial intelligence and robotics.
